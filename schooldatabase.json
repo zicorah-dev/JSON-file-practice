@@ -1,0 +1,16 @@
+{
+    "students": [
+        {
+            "name": "John",
+            "Score": 70
+        },
+        {
+            "name": "Mary",
+            "Score": 90
+        },
+        {
+            "name": "Ayo",
+            "Score": 80
+        }
+    ]
+}
